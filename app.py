@@ -54,9 +54,9 @@ random_state = st.sidebar.number_input("random_state", min_value=0, max_value=99
 def make_dataset(name: str, samples: int, seed: int):
     """Generate a 2D classification dataset for visualization."""
     if name == "moons":
-        return make_moons(n_samples=samples, noise=0.25, random_state=seed)
+        return make_moons(n_samples=samples, noise=0.35, random_state=seed)
     if name == "circles":
-        return make_circles(n_samples=samples, noise=0.15, factor=0.5, random_state=seed)
+        return make_circles(n_samples=samples, noise=0.35, factor=0.5, random_state=seed)
     return make_blobs(n_samples=samples, centers=3, cluster_std=1.5, random_state=seed)
 
 
